@@ -1,9 +1,9 @@
 # ai-engineering-notes
 # AI Engineering Notes
 
-记录 AI 应用开发工程实战与底层原理拆解，每期配套 5–6 分钟 B 站视频与 50–150 行最小可运行 Demo。
+记录 AI 应用开发工程实战与底层原理拆解，每期配套 5以上分钟 B 站视频与 50–150 行最小可运行 Demo（可能更多）。
 
-- B 站主页：[破行必然](https://space.bilibili.com/你的UID)
+- B 站主页：[破行必然](https://space.bilibili.com/3494356197575450)
 - 技术栈：Python / FastAPI / RAG / Milvus / LangGraph / Agent / MCP
 
 ## 目录索引
